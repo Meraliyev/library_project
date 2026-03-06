@@ -35,13 +35,12 @@ Vector DB, OpenSearch, Outcome Alignment Engine, PostgreSQL, MinIO, Redis и ш�
 ## Mapping на Search 2.1
 
 ### Из отчёта
-- микросервисы: API gateway / orchestrator / OAE / OpenSearch / Vector DB / metadata / cache / recommender fileciteturn3file0
-- pipeline: `ANN + BM25 -> HybridMerge -> CrossEncoder Rerank -> OAE.Annotate -> PolicyFilter` fileciteturn3file0
-- entities: `content`, `unit`, `unit_meta`, `outcome`, `outcome_map`, `embedding`, `interaction` fileciteturn3file0
-- API: `POST /search`, `POST /recommendations` fileciteturn3file0
-- explainability: `matched outcomes`, `evidence spans`, `KG links`, reasons fileciteturn3file0
-- on-prem, multilingual, LO-oriented architecture and policy controls fileciteturn3file0
-
+- микросервисы: API gateway / orchestrator / OAE / OpenSearch / Vector DB / metadata / cache / recommender
+- pipeline: `ANN + BM25 -> HybridMerge -> CrossEncoder Rerank -> OAE.Annotate -> PolicyFilter` 
+- entities: `content`, `unit`, `unit_meta`, `outcome`, `outcome_map`, `embedding`, `interaction` 
+- API: `POST /search`, `POST /recommendations`
+- explainability: `matched outcomes`, `evidence spans`, `KG links`, reasons 
+- on-prem, multilingual, LO-oriented architecture and policy controls
 ### В коде
 - `/search` — гибридный поиск с OAE и policy
 - `/recommendations` — подбор ресурсов под target outcomes
