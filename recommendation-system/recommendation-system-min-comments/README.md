@@ -1,6 +1,6 @@
 # Recommendation System
 
-Минимальная референсная реализация архитектуры Recommendation Extension 2.2.
+Минимальная референсная реализация архитектуры Recommendation Extension.
 
 ## Quickstart
 
